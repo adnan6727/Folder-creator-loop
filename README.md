@@ -10,11 +10,12 @@ A Bash loop that creates many folders with one command, and a second loop that d
 Linux, macOS, WSL or Git Bash.
 
 ## Create folders
-Creates `Day1` to `Day10` in the current folder.
-```bash
-chmod +x create_folders.sh
-./create_folders.sh
-```
+#!/bin/bash
+
+for (( int=1; int<=10; int++ ))
+do
+    mkdir "Day$int"
+done
 
 ## Delete folders
 **Warning:** this permanently removes `Day1` to `Day10` and everything inside them.
