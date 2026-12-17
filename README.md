@@ -19,18 +19,17 @@ done
 
 ## Delete folders
 **Warning:** this permanently removes `Day1` to `Day10` and everything inside them.
-```bash
-chmod +x delete_folders.sh
-./delete_folders.sh
+```#!/bin/bash
+
+for ((i=1; i<=10; i++))
+do
+    rm -r "Day$i"
+    echo "Day$i deleted successfully"
+done
 ```
 
 ## Change the number of folders
 Replace `10` with another number, such as `1000`, in both scripts.
 
-## Screenshots
-### Scripts
-![Create script](screenshots/create_script.png)
-![Delete script](screenshots/delete_script.png)
 
-### Output
-![Output](screenshots/output.png)
+
